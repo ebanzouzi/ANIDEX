@@ -3,8 +3,23 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>ANIDEX</title>
-    <link rel="shortcut icon" href="./assets/logo.png" type="image/x-icon">
+    <!-- Titre optimisé -->
+    <title>ANIDEX | Recherchez vos Animes et Mangas préférés</title>
+
+    <!-- Description pour Google -->
+    <meta
+      name="description"
+      content="Découvrez ANIDEX, votre base de données d'animes. Consultez les scores, les trailers, et les studios de vos séries préférées en un clic."
+    />
+
+    <!-- Balises pour les réseaux sociaux (Open Graph) -->
+    <meta property="og:title" content="ANIDEX - Database Anime" />
+    <meta
+      property="og:description"
+      content="Recherche d'animes en temps réel avec l'API Jikan."
+    />
+    <meta property="og:image" content="./assets/logo.png" />
+    <link rel="shortcut icon" href="./assets/logo.png" type="image/x-icon" />
     <link rel="stylesheet" href="style.css" />
     <link
       rel="stylesheet"
@@ -15,49 +30,37 @@
     <!-- header -->
     <header>
       <div class="logo">
-        <img
-          src="./assets/logo.png"
-          alt="logo"
-        />
+        <img src="./assets/logo.png" alt="logo" />
         <h1><span>ANI</span>DEX</h1>
       </div>
 
       <div class="search">
         <div class="search-zone">
           <input
-          type="text"
-          name="search"
-          id="search-btn"
-          placeholder="Entrez un manga/anime"
-          autocomplete="off"
-        />
+            type="text"
+            name="search"
+            id="search-btn"
+            placeholder="Entrez un manga/anime"
+            autocomplete="off"
+          />
 
           <i class="fa-solid fa-xmark" id="remove-footer"></i>
 
           <div id="suggestion"></div>
         </div>
-        
+
         <i class="fa-solid fa-magnifying-glass" id="icon-search"></i>
       </div>
-
-      
     </header>
     <!-- loader -->
-     <div id="loader" class="hidden">
+    <div id="loader" class="hidden">
       <div class="loader"></div>
-     </div>
+    </div>
 
     <!-- Container de toute la card -->
-    <div class="container">
-      
-    </div>
+    <div class="container"></div>
 
-    <div class="hidden container-videoYoutube">
-       
-      
-    </div>
-    
-    
+    <div class="hidden container-videoYoutube"></div>
 
     <script src="script.js"></script>
   </body>
