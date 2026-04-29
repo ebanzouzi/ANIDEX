@@ -30,6 +30,7 @@ body {
 
 header {
   display: flex;
+  flex-direction: column;
   flex-wrap: wrap;
   align-items: center;
   padding: 15px;
@@ -92,7 +93,7 @@ header .search input {
 }
 
 header .search i {
-  color: var(--title-color);
+  color: var(--bg-card);
   cursor: pointer;
 }
 
@@ -102,6 +103,7 @@ header .search i:hover {
 
 #suggestion {
   border: 1px solid var(--famous);
+  border-radius: 0 0 10px 10px;
   max-height: 300px;
   /* width: 50px; */
   overflow-y: auto;
@@ -112,6 +114,7 @@ header .search i:hover {
   left: 0;
   overflow-x: hidden;
   scrollbar-width: none;
+  background-color: var(--bg-card);
 }
 
 .suggestion-item {
@@ -523,6 +526,12 @@ header .search i:hover {
 @media screen and (min-width: 480px) {
   .image-bottom {
     flex-direction: row; /* Côte à côte dès qu'on a un peu de place */
+  }
+}
+
+@media screen and (min-width:600px) {
+  header {
+    flex-direction: row;
   }
 }
 
